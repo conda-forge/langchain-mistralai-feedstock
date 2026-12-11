@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: langchain-mistralai
-  version: 1.2.0
+  version: "1.2.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/langchain_mistralai-${{ version }}.tar.gz
-  sha256: 59b1729f1b1357531793a87ab1e322903217710aadad1c5c1fa761249c519c35
+  sha256: aa111598fbaa6f0f4b2e6ac2e98fe1a108b068e975ded0556d1f5c7f8fe9b397
 
 build:
   number: 0
